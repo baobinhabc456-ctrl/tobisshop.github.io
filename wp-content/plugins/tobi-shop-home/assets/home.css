@@ -1,0 +1,177 @@
+/* TOBI's SHOP homepage. Scoped styles; Astra owns the header and footer. */
+body.tobi-home-page #content > .ast-container {
+  display: block;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+}
+body.tobi-home-page #primary { width: 100%; margin: 0; padding: 0; }
+body.tobi-home-page #secondary { display: none; }
+body.tobi-home-page .site-main > .ast-article-single { padding: 0; margin: 0; background: transparent; }
+body.tobi-home-page .site-main > article > .entry-header { display: none; }
+body.tobi-home-page .entry-content { margin: 0; }
+body.tobi-home-page #masthead .ast-primary-header-bar { background: #fbf7f2; border-bottom: 1px solid #e8ddd3; }
+body.tobi-home-page #masthead .main-header-menu .menu-link { color: #30251f !important; }
+body.tobi-home-page #masthead .main-header-menu .menu-link:hover { color: #8d4936 !important; }
+
+#tobi-home {
+  --th-bg: #fbf7f2;
+  --th-ink: #30251f;
+  --th-muted: #75665b;
+  --th-accent: #8d4936;
+  --th-line: #e8ddd3;
+  --th-soft: #f1e7db;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 0 24px;
+  background: var(--th-bg);
+  color: var(--th-ink);
+  font-family: "Noto Sans", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+#tobi-home *, #tobi-home *::before, #tobi-home *::after { box-sizing: border-box; }
+#tobi-home [hidden] { display: none !important; }
+#tobi-home :is(h1, h2, h3, p, figure) { margin: 0; padding: 0; }
+#tobi-home :is(h1, h2, h3) { color: var(--th-ink); font-family: inherit; font-weight: 600; line-height: 1.3; }
+#tobi-home a { color: inherit; text-decoration: none; }
+#tobi-home img { max-width: 100%; }
+#tobi-home svg { display: block; width: 20px; height: 20px; flex-shrink: 0; }
+#tobi-home .th-container { width: min(1280px, calc(100% - 80px)); max-width: 1280px; margin-inline: auto; }
+#tobi-home .th-section { margin-block: 76px; }
+#tobi-home .th-eyebrow { margin-bottom: 12px; color: var(--th-accent); font-size: 11px; font-weight: 700; letter-spacing: .13em; line-height: 1.6; }
+#tobi-home .th-hero { width: 100%; margin: 0; padding: 0; }
+#tobi-home .th-hero > a { display: block; }
+#tobi-home .th-banner { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
+#tobi-home .th-intro { max-width: 790px; padding-block: 50px 0; text-align: center; }
+#tobi-home .th-intro h1 { font-size: clamp(27px, 3.3vw, 40px); letter-spacing: -.02em; }
+#tobi-home .th-lead { max-width: 640px; margin: 16px auto 24px; color: var(--th-muted); }
+#tobi-home .th-button,
+#tobi-home ul.products li.product :is(.button, .added_to_cart) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 12px 24px;
+  border: 1px solid var(--th-accent);
+  border-radius: 999px;
+  background: var(--th-accent);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  white-space: normal;
+  text-decoration: none;
+}
+#tobi-home .th-button:hover,
+#tobi-home ul.products li.product :is(.button, .added_to_cart):hover { background: var(--th-ink); border-color: var(--th-ink); color: #fff; }
+#tobi-home .th-button-outline { background: transparent; color: var(--th-ink); border-color: var(--th-ink); }
+#tobi-home .th-section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-bottom: 30px; }
+#tobi-home .th-section-head h2 { font-size: clamp(25px, 2.8vw, 34px); letter-spacing: -.02em; }
+#tobi-home .th-section-head > p { max-width: 310px; color: var(--th-muted); font-size: 14px; }
+#tobi-home .th-section-head > div > p:last-child:not(.th-eyebrow) { margin-top: 12px; color: var(--th-muted); }
+#tobi-home .th-categories { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+#tobi-home .th-category { min-width: 0; }
+#tobi-home .th-category-image { position: relative; overflow: hidden; aspect-ratio: 1; border-radius: 18px; background: var(--th-soft); }
+#tobi-home .th-category-image > img { display: block; width: 100%; height: 100%; object-fit: contain; }
+#tobi-home .th-category-art { display: grid; place-items: center; width: 100%; height: 100%; color: var(--th-accent); background: radial-gradient(circle at 25% 20%, #fffaf5, #efe1d2); }
+#tobi-home .th-category:nth-child(2) .th-category-art { background: radial-gradient(circle at 75% 10%, #fff, #e9e0d7); }
+#tobi-home .th-category:nth-child(3) .th-category-art { background: radial-gradient(circle at 25% 20%, #fff6ee, #dfc9b8); }
+#tobi-home .th-category-art svg { width: 48%; height: 48%; }
+#tobi-home .th-category-arrow { position: absolute; right: 14px; bottom: 14px; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: #fff; color: var(--th-ink); }
+#tobi-home .th-category h3 { margin-top: 16px; font-size: 19px; }
+#tobi-home .th-category p { margin-top: 4px; color: var(--th-muted); font-size: 13px; }
+#tobi-home .th-tabs { display: flex; gap: 34px; margin-bottom: 26px; border-bottom: 1px solid var(--th-line); }
+#tobi-home .th-tabs > button { position: relative; min-height: 48px; margin: 0 0 -1px; padding: 12px 0; border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: transparent; color: var(--th-muted); font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; }
+#tobi-home .th-tabs > button[aria-selected="true"] { border-bottom-color: var(--th-accent); color: var(--th-accent); font-weight: 700; }
+#tobi-home.th-enhanced .th-panel-heading { display: none; }
+#tobi-home .th-panel-heading { margin: 30px 0 20px; font-size: 22px; }
+#tobi-home .th-panel { min-width: 0; }
+#tobi-home ul.products { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 22px; margin: 0; padding: 0; list-style: none; }
+#tobi-home ul.products::before, #tobi-home ul.products::after { display: none; content: none; }
+#tobi-home ul.products li.product { position: relative; display: flex; flex-direction: column; float: none !important; width: auto !important; min-width: 0; margin: 0 !important; padding: 12px; border: 1px solid var(--th-line); border-radius: 18px; background: #fff; box-shadow: 0 4px 16px rgb(48 37 31 / 4%); text-align: left; }
+#tobi-home .astra-shop-thumbnail-wrap { overflow: hidden; border-radius: 12px; }
+#tobi-home ul.products li.product :is(.woocommerce-loop-product__link, .astra-shop-thumbnail-wrap > a) > img { display: block; width: 100%; height: auto !important; aspect-ratio: 3 / 4; margin: 0 0 12px !important; border-radius: 12px; object-fit: contain; background: #f5f1ec; }
+#tobi-home .astra-shop-summary-wrap { display: flex; flex: 1; flex-direction: column; min-width: 0; padding: 4px 2px 0; text-align: left; }
+#tobi-home ul.products .woocommerce-loop-product__title { display: -webkit-box; min-height: 2.9em; margin: 8px 0 !important; padding: 0 !important; overflow: hidden; color: var(--th-ink) !important; font: 500 15px/1.45 "Noto Sans", Arial, sans-serif; overflow-wrap: anywhere; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+#tobi-home ul.products .ast-woo-product-category { color: var(--th-muted); font-size: 12px; }
+#tobi-home ul.products .price { display: flex !important; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin: 0 0 16px; color: var(--th-ink) !important; font-size: 16px; font-weight: 700; }
+#tobi-home ul.products .price del { color: var(--th-muted); font-size: 13px; font-weight: 400; }
+#tobi-home ul.products .price ins { background: transparent; color: var(--th-accent); text-decoration: none; }
+#tobi-home ul.products li.product :is(.button, .added_to_cart) { width: 100%; min-height: 44px; margin: auto 0 0 !important; padding: 11px 8px; color: #fff !important; }
+#tobi-home ul.products li.product .added_to_cart { margin-top: 8px !important; background: var(--th-ink); }
+#tobi-home ul.products .onsale { top: 10px; right: auto; bottom: auto; left: 10px; min-width: 0; min-height: 0; margin: 0; padding: 5px 10px; border-radius: 999px; background: var(--th-accent); color: #fff; font-size: 12px; line-height: 1.5; }
+#tobi-home .ast-onsale-card { background: var(--th-accent); color: #fff; box-shadow: none; }
+#tobi-home .th-center { margin-top: 30px; text-align: center; }
+#tobi-home .th-text-link { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: var(--th-accent); font-size: 14px; font-weight: 600; white-space: nowrap; }
+#tobi-home .th-text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+#tobi-home .th-empty { padding: 36px 24px; border: 1px dashed var(--th-line); border-radius: 16px; color: var(--th-muted); text-align: center; }
+#tobi-home .th-about { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 88px); align-items: center; padding: 42px; border-radius: 24px; background: var(--th-soft); }
+#tobi-home .th-brand-card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; min-height: 340px; padding: 32px; border-radius: 16px; background: #fbf7f2; text-align: center; }
+#tobi-home .th-brand-card img { width: min(220px, 75%); height: auto; }
+#tobi-home .th-brand-card p { color: var(--th-accent); font-size: 11px; font-weight: 700; letter-spacing: .12em; }
+#tobi-home .th-about h2 { margin-bottom: 20px; font-size: clamp(28px, 3vw, 38px); letter-spacing: -.02em; }
+#tobi-home .th-about-copy > p:not(.th-eyebrow) { margin-bottom: 26px; color: var(--th-muted); }
+#tobi-home .th-posts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+#tobi-home .th-post { min-width: 0; overflow: hidden; border: 1px solid var(--th-line); border-radius: 18px; background: #fff; }
+#tobi-home .th-post-image { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: var(--th-soft); }
+#tobi-home .th-post-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#tobi-home .th-post-placeholder { display: grid; place-content: center; width: 100%; height: 100%; color: var(--th-accent); font-family: Georgia, serif; font-size: 32px; line-height: 1.3; text-align: center; }
+#tobi-home .th-post-copy { padding: 24px; }
+#tobi-home .th-post-copy h3 { margin-bottom: 12px; font-size: 20px; }
+#tobi-home .th-post-copy p { margin-bottom: 12px; color: var(--th-muted); font-size: 14px; }
+#tobi-home :is(a, button):focus-visible { outline: 2px solid var(--th-accent); outline-offset: 4px; }
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #tobi-home .th-category-image > img { transition: transform .25s ease; }
+  #tobi-home a.th-category:hover .th-category-image > img { transform: scale(1.025); }
+  #tobi-home ul.products li.product { transition: box-shadow .2s ease; }
+  #tobi-home ul.products li.product:hover { box-shadow: 0 10px 26px rgb(48 37 31 / 9%); }
+}
+@media (max-width: 921px) {
+  body.tobi-home-page #masthead .site-title,
+  body.tobi-home-page #masthead .site-title a { white-space: nowrap; overflow-wrap: normal; word-break: normal; }
+  #tobi-home .th-container { width: calc(100% - 40px); }
+  #tobi-home .th-section { margin-block: 52px; }
+  #tobi-home .th-section-head { align-items: flex-start; flex-direction: column; gap: 12px; }
+  #tobi-home .th-section-head > p { max-width: none; }
+  #tobi-home ul.products { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
+  #tobi-home .th-categories { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 18px; }
+  #tobi-home .th-about { padding: 28px; gap: 28px; }
+  #tobi-home .th-brand-card { min-height: 280px; padding: 22px; }
+  #tobi-home .th-posts { gap: 16px; }
+  #tobi-home .th-post-copy { padding: 18px; }
+  #tobi-home .th-post-copy h3 { font-size: 18px; }
+}
+@media (max-width: 767px) {
+  #tobi-home .th-about { grid-template-columns: minmax(0, 1fr); }
+  #tobi-home .th-brand-card { min-height: 250px; }
+  #tobi-home .th-brand-card img { width: 160px; }
+  #tobi-home .th-posts { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 544px) {
+  #tobi-home .th-container { width: calc(100% - 28px); }
+  #tobi-home .th-intro { padding-top: 32px; }
+  #tobi-home .th-intro .th-eyebrow { max-width: 260px; margin-inline: auto; }
+  #tobi-home .th-lead { font-size: 15px; }
+  #tobi-home .th-section { margin-block: 40px; }
+  #tobi-home .th-section-head { margin-bottom: 22px; }
+  #tobi-home .th-section-head h2 { font-size: 25px; }
+  #tobi-home .th-categories { gap: 22px 12px; }
+  #tobi-home .th-category-image { border-radius: 14px; }
+  #tobi-home .th-category h3 { margin-top: 12px; font-size: 17px; }
+  #tobi-home .th-category p { font-size: 12px; }
+  #tobi-home .th-category-arrow { right: 10px; bottom: 10px; width: 30px; height: 30px; }
+  #tobi-home .th-tabs { justify-content: space-between; gap: 12px; }
+  #tobi-home .th-tabs > button { font-size: 14px; }
+  #tobi-home ul.products { gap: 18px 10px; }
+  #tobi-home ul.products li.product { padding: 8px; border-radius: 14px; }
+  #tobi-home ul.products .woocommerce-loop-product__title { font-size: 14px; }
+  #tobi-home ul.products .price { font-size: 15px; }
+  #tobi-home ul.products li.product :is(.button, .added_to_cart) { padding-inline: 5px; font-size: 13px; }
+  #tobi-home .th-about { padding: 22px; }
+  #tobi-home .th-post-copy { padding: 22px; }
+}

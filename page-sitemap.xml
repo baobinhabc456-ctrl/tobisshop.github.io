@@ -1,42 +1,42 @@
-<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="https://tobisshop.github.io/main-sitemap.css"?>
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/css" href="https://baobinhabc456-ctrl.github.io/tobisshop.github.io/main-sitemap.css"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
-		<loc>https://tobisshop.github.io/</loc>
+		<loc>https://baobinhabc456-ctrl.github.io/tobisshop.github.io/</loc>
 		<lastmod>2026-12-02T09:32:59+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://tobisshop.github.io/cua-hang/</loc>
+		<loc>https://baobinhabc456-ctrl.github.io/tobisshop.github.io/cua-hang/</loc>
 		<lastmod>2026-12-02T06:17:38+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://tobisshop.github.io/thanh-toan/</loc>
+		<loc>https://baobinhabc456-ctrl.github.io/tobisshop.github.io/thanh-toan/</loc>
 		<lastmod>2026-12-02T06:17:38+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://tobisshop.github.io/tai-khoan/</loc>
+		<loc>https://baobinhabc456-ctrl.github.io/tobisshop.github.io/tai-khoan/</loc>
 		<lastmod>2026-12-02T06:17:38+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://tobisshop.github.io/gioi-thieu/</loc>
+		<loc>https://baobinhabc456-ctrl.github.io/tobisshop.github.io/gioi-thieu/</loc>
 		<lastmod>2026-12-02T11:23:19+00:00</lastmod>
 		<image:image>
-			<image:loc>https://tobisshop.github.io/wp-content/uploads/2026/12/Logo-TOBIs-SHOP-voi-monogram-chu-T-2-1.png</image:loc>
+			<image:loc>https://baobinhabc456-ctrl.github.io/tobisshop.github.io/wp-content/uploads/2026/12/Logo-TOBIs-SHOP-voi-monogram-chu-T-2-1.png</image:loc>
 		</image:image>
 	</url>
 	<url>
-		<loc>https://tobisshop.github.io/lien-he/</loc>
+		<loc>https://baobinhabc456-ctrl.github.io/tobisshop.github.io/lien-he/</loc>
 		<lastmod>2026-12-02T12:46:42+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://tobisshop.github.io/chinh-sach-mua-hang/</loc>
+		<loc>https://baobinhabc456-ctrl.github.io/tobisshop.github.io/chinh-sach-mua-hang/</loc>
 		<lastmod>2026-12-02T12:52:56+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://tobisshop.github.io/hoan-tien-tra-hang/</loc>
+		<loc>https://baobinhabc456-ctrl.github.io/tobisshop.github.io/hoan-tien-tra-hang/</loc>
 		<lastmod>2026-12-02T13:09:32+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://tobisshop.github.io/gio-hang/</loc>
+		<loc>https://baobinhabc456-ctrl.github.io/tobisshop.github.io/gio-hang/</loc>
 		<lastmod>2026-12-02T17:22:36+00:00</lastmod>
 	</url>
 </urlset>
